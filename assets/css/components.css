@@ -511,6 +511,10 @@
     margin-inline: auto;
   }
 
+  .hero-title {
+    margin-inline: auto;
+  }
+
   .hero-actions {
     justify-content: center;
   }
