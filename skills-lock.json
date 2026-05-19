@@ -252,6 +252,18 @@
       "sourceType": "github",
       "skillPath": "skills/video/SKILL.md",
       "computedHash": "6bd8dc2c4d9a78820065c3e724b23ae19e03020af37fa0667281e5c318cd131d"
+    },
+    "superpowers": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/superpowers/SKILL.md",
+      "computedHash": "f971beb100149109c2420c6d1dc682633462f923e0bbf9c19d69fad94cd5fa2a"
+    },
+    "getshitdone": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/getshitdone/SKILL.md",
+      "computedHash": "af042548aed2236983ea4937a99c83f3b91747309891b0de907015984b5a391e"
     }
   }
 }

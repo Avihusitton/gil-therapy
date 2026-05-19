@@ -4,21 +4,21 @@
    ============================================================= */
 
 /**
- * Webhook endpoint (Google Apps Script — Deploy → Web app URL).
+ * Webhook endpoint (Make.com Custom Webhook URL).
  * If left as the placeholder, the form falls back to mailto: so
  * submissions still reach the inbox.
  *
  * Example after deploy:
- *   const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbXYZ.../exec';
+ *   const WEBHOOK_URL = 'https://hook.make.com/YOUR_WEBHOOK_ID';
  */
-const SHEET_ENDPOINT = 'PASTE_YOUR_APPS_SCRIPT_URL_HERE';
+const WEBHOOK_URL = "https://hook.eu1.make.com/xac8wtpa12wjh2c3glfktolfowdvrbbw";
 const MAILTO_TO = 'therapy@gilsitton.com';
 
 const SUBJECT_LABELS = {
   'children': 'טיפול דיאדי ורגשי לילדים',
-  'adults':   'טיפול רגשי למבוגרים',
-  'zoom':     'טיפול בזום',
-  'other':    'אחר'
+  'adults': 'טיפול רגשי למבוגרים',
+  'zoom': 'טיפול בזום',
+  'other': 'אחר'
 };
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -39,22 +39,31 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.textContent = 'שולח...';
     }
 
-    const webhookConfigured = SHEET_ENDPOINT && SHEET_ENDPOINT !== 'PASTE_YOUR_APPS_SCRIPT_URL_HERE';
+    const webhookConfigured = WEBHOOK_URL && WEBHOOK_URL !== "YOUR_MAKE_WEBHOOK_URL_HERE";
 
     let mode = 'mailto';
     let webhookOk = false;
 
     if (webhookConfigured) {
       try {
-        await fetch(SHEET_ENDPOINT, {
+        console.log("🚀 Sending payload to Make.com:", payload);
+        
+        // Send payload according to webhook-contract.md
+        const response = await fetch(WEBHOOK_URL, {
           method: 'POST',
-          mode: 'no-cors',  // required by Google Apps Script
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload)
         });
-        webhookOk = true;
-        mode = 'webhook';
+
+        if (response.ok) {
+          console.log("✅ Webhook fetch succeeded:", response);
+          webhookOk = true;
+          mode = 'webhook';
+        } else {
+          console.error("❌ Webhook fetch returned non-ok status:", response.status, response.statusText);
+        }
       } catch (err) {
+        console.error("❌ Fetch failed details:", err);
         console.warn('Webhook submit failed — falling back to mailto:', err);
       }
     }
@@ -81,13 +90,23 @@ document.addEventListener('DOMContentLoaded', () => {
 /* ─── data ─── */
 
 function collect(form) {
+  const subjectKey = form.querySelector('#contact-subject')?.value || '';
+  const now = new Date();
+  
+  // Format DD.MM.YYYY
+  const dateStr = `${now.getDate()}.${now.getMonth() + 1}.${now.getFullYear()}`;
+  // Format HH:MM
+  const timeStr = now.toLocaleTimeString('he-IL', { hour: '2-digit', minute: '2-digit', hour12: false });
+
   return {
-    name:    form.querySelector('#contact-name')?.value.trim()    || '',
-    phone:   form.querySelector('#contact-phone')?.value.trim()   || '',
-    email:   form.querySelector('#contact-email')?.value.trim()   || '',
-    subject: form.querySelector('#contact-subject')?.value        || '',
+    site_source: "gil_therapy",
+    name: form.querySelector('#contact-name')?.value.trim() || '',
+    phone: form.querySelector('#contact-phone')?.value.trim() || '',
+    email: form.querySelector('#contact-email')?.value.trim() || '',
+    reason: SUBJECT_LABELS[subjectKey] || 'לא צוין',
     message: form.querySelector('#contact-message')?.value.trim() || '',
-    source:  'אתר'
+    date: dateStr,
+    time: timeStr
   };
 }
 
@@ -119,15 +138,15 @@ function buildMailto(p) {
     `שם: ${p.name}`,
     `טלפון: ${p.phone}`
   ];
-  if (p.email)   lines.push(`אימייל: ${p.email}`);
-  if (p.subject) lines.push(`סיבת הפנייה: ${SUBJECT_LABELS[p.subject] || p.subject}`);
+  if (p.email) lines.push(`אימייל: ${p.email}`);
+  if (p.reason) lines.push(`סיבת הפנייה: ${p.reason}`);
   if (p.message) {
     lines.push('');
     lines.push('הודעה:');
     lines.push(p.message);
   }
   lines.push('');
-  lines.push(`נשלח מהאתר ב-${new Date().toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem' })}`);
+  lines.push(`נשלח מהאתר בתאריך ${p.date} בשעה ${p.time}`);
   const body = lines.join('\n');
   return `mailto:${MAILTO_TO}?subject=${encodeURIComponent(subjectLine)}&body=${encodeURIComponent(body)}`;
 }

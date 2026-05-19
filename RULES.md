@@ -92,3 +92,9 @@ Also frozen: every `<meta>` tag, `og:*`, `twitter:*`, `<link rel="canonical">`, 
 - `audit.md` — QA checklist with `[x]` items. Update when you ship a verified change so the next session sees what's been confirmed.
 - `product-context.md` — brand voice, target personas, CTA constraints (including the calendar-booking ban).
 - `README.md` — short Hebrew project overview.
+
+## 🛡️ Architecture & Skill Policy
+1. **NO BACKEND CODE:** No Node.js, no Express, no local servers. This is a 100% static site.
+2. **Default allowed skills:** architecture, frontend-api-integration, debugging-strategies.
+3. **NEVER delegate to community skills for:** Legal wording, privacy, therapist claims, or brand voice decisions. Always escalate to the user.
+
