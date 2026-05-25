@@ -7,7 +7,7 @@ many social crawlers still prefer JPEG).
 from pathlib import Path
 from PIL import Image, ImageOps
 
-ROOT = Path(__file__).resolve().parent.parent / "assets" / "images"
+ROOT = Path(__file__).resolve().parent.parent / "public" / "assets" / "images"
 UI = ROOT / "ui"
 OG = ROOT / "og"
 
