@@ -189,6 +189,16 @@
 - [ ] להחליף תמונות placeholder בתמונות אמיתיות של גיל
 - [ ] לעדכן את קואורדינטות המפה בדף contact.html
 - [ ] לבדוק Schema ב-Google Rich Results Test
+- [x] הטמעת פיקסל של Meta בכל דפי האתר (עם מזהה placeholder)
+- [x] מעקב המרות והקלקות ב-JavaScript (WhatsApp, שיחות טלפון, ושליחת טופס צור קשר)
+- [x] מנגנוני גיבוי ומניעת שגיאות במקרה שחוסמי פרסומות מונעים טעינת סקריפטים
+
+  **עדכון מעקב והמרות (24.05.2026):**
+  - הוטמע קוד הבסיס של Meta Pixel בכל 5 דפי האתר.
+  - נוסף מעקב המרה לטופס יצירת קשר (`generate_lead` ב-GA4 ו-`Lead` ב-Meta Pixel) בקובץ `contact.js`.
+  - נוסף מעקב הקלקות על קישורי WhatsApp (`whatsapp_click` ב-GA4 ו-`Contact` ב-Meta Pixel) בקובץ `main.js`.
+  - נוסף מעקב הקלקות על קישורי טלפון (`phone_click` ב-GA4 ו-`Contact` ב-Meta Pixel) בקובץ `main.js`.
+  - נבדק ואומת end-to-end מול שרת מקומי.
 
 ---
 

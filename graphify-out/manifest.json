@@ -1,0 +1,152 @@
+{
+  "C:\\Avihusitton\\gil\\assets\\js\\contact.js": {
+    "mtime": 1779643138.2568629,
+    "ast_hash": "ed92077f11d40f56d5442bc17e1501bc",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\js\\main.js": {
+    "mtime": 1779643147.037392,
+    "ast_hash": "31b03a3601a2b3768c5d6c478324cfe1",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\js\\schema.js": {
+    "mtime": 1778526883.408034,
+    "ast_hash": "3fd6e32abc98f40f68b1bac77053a925",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\about.html": {
+    "mtime": 1779643111.184469,
+    "ast_hash": "aebffe4ae668c3c9b8418c0aa548dabd",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\adult-therapy.html": {
+    "mtime": 1779643125.2837718,
+    "ast_hash": "092155667b34f44034ebb3811d2c22cb",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\architecture.md": {
+    "mtime": 1778474589.2072282,
+    "ast_hash": "46a50b1c0ce11f83fe320ec56494a469",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\audit.md": {
+    "mtime": 1779643421.6056721,
+    "ast_hash": "391dcb57aa94a81847292650cdb07017",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\children-therapy.html": {
+    "mtime": 1779643116.816152,
+    "ast_hash": "8d523d433bff2c6e9e7158c61266a66a",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\contact.html": {
+    "mtime": 1779643131.3968952,
+    "ast_hash": "f2b2fdc6ccdaaddaa9213721ad904462",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\index.html": {
+    "mtime": 1779643104.8543327,
+    "ast_hash": "cab0506339b3c2eb11cb3f125d0e3d8c",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\landing-adults.html": {
+    "mtime": 1779710669.6780388,
+    "ast_hash": "e6668dbcc8d11bdc5451e83b11d79578",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\product-context.md": {
+    "mtime": 1778443073.0234976,
+    "ast_hash": "523d038cb83c9bedc88f990c6c030860",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\README.md": {
+    "mtime": 1778474589.2051425,
+    "ast_hash": "e7e6bf1114c1101fb380ebcba4eec918",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\RULES.md": {
+    "mtime": 1779694728.6622689,
+    "ast_hash": "a0e085eda3a831262bacb0cf8dda845f",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\webhook-contract.md": {
+    "mtime": 1779191818.8144343,
+    "ast_hash": "b2d9d1eded7677e74653ad649f0113f2",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\logo.svg": {
+    "mtime": 1778232174.7321424,
+    "ast_hash": "04b2df784c1ce3589fbaa80a28d6d5bf",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\og\\about.jpg": {
+    "mtime": 1778523768.2583678,
+    "ast_hash": "3a9cbceb4cfb46e829d276f3e016907d",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\og\\adults.jpg": {
+    "mtime": 1778523768.2599561,
+    "ast_hash": "54c4f6b84fb3b69423638c2ee20ee00b",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\og\\children.jpg": {
+    "mtime": 1778523768.261036,
+    "ast_hash": "54c4f6b84fb3b69423638c2ee20ee00b",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\og\\contact.jpg": {
+    "mtime": 1778523768.2626684,
+    "ast_hash": "7be11ff51fbf6d4d8c30916894ab613d",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\og\\home.jpg": {
+    "mtime": 1778523768.263723,
+    "ast_hash": "7be11ff51fbf6d4d8c30916894ab613d",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\ui\\adult-therapy.jpg": {
+    "mtime": 1778523768.2654045,
+    "ast_hash": "5a337e202ef8fd941524c793b7d9dad6",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\ui\\adult-therapy.webp": {
+    "mtime": 1778523768.267414,
+    "ast_hash": "5e69a9a1e1387fae5805da5d07d75ab3",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\ui\\children-therapy.jpg": {
+    "mtime": 1778523768.2689378,
+    "ast_hash": "5a337e202ef8fd941524c793b7d9dad6",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\ui\\children-therapy.webp": {
+    "mtime": 1778523768.2689378,
+    "ast_hash": "5e69a9a1e1387fae5805da5d07d75ab3",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\ui\\gil-about.jpg": {
+    "mtime": 1778523768.2707894,
+    "ast_hash": "8fbbedd8f470dd0e6d26a5aaf2916529",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\ui\\gil-about.webp": {
+    "mtime": 1778523768.2707894,
+    "ast_hash": "38d00b34dd895410dc7aff16a273daed",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\ui\\gil-hero.jpg": {
+    "mtime": 1778523768.2742958,
+    "ast_hash": "5e7e5a6b82ed2cb9bc67ec67172871ed",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\assets\\images\\ui\\gil-hero.webp": {
+    "mtime": 1778523768.2742958,
+    "ast_hash": "e6aa69cdbb358ca86587e00fedac9c55",
+    "semantic_hash": ""
+  },
+  "C:\\Avihusitton\\gil\\landing-dyadic.html": {
+    "mtime": 1779710663.0283623,
+    "ast_hash": "8dca0ccce4fcc6acc8c6218b97502a6f",
+    "semantic_hash": ""
+  }
+}

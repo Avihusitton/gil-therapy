@@ -264,6 +264,12 @@
       "sourceType": "local",
       "skillPath": ".agents/skills/getshitdone/SKILL.md",
       "computedHash": "af042548aed2236983ea4937a99c83f3b91747309891b0de907015984b5a391e"
+    },
+    "caveman": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": ".agents/skills/caveman/SKILL.md",
+      "computedHash": "3a088b2d1d29d595a13aa96e98945faea0b0ffcb48bf868b398d32ba6881dad3"
     }
   }
 }

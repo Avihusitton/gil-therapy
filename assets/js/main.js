@@ -134,4 +134,62 @@ document.addEventListener('DOMContentLoaded', function () {
     }, { passive: true });
   }
 
+  /* ========================
+     Click Tracking (WhatsApp & Phone)
+     ======================== */
+  document.addEventListener('click', function (e) {
+    const anchor = e.target.closest('a');
+    if (!anchor) return;
+
+    const href = anchor.getAttribute('href') || '';
+
+    // WhatsApp Tracking
+    if (href.includes('wa.me') || href.includes('whatsapp.com') || href.startsWith('whatsapp:')) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'whatsapp_click', {
+            'event_category': 'engagement',
+            'event_label': href
+          });
+        }
+      } catch (err) {
+        console.warn('GA4 WhatsApp tracking failed:', err);
+      }
+      try {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Contact', {
+            'content_name': 'whatsapp',
+            'content_category': 'cta'
+          });
+        }
+      } catch (err) {
+        console.warn('Meta Pixel WhatsApp tracking failed:', err);
+      }
+    }
+
+    // Phone Tracking
+    if (href.startsWith('tel:')) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'phone_click', {
+            'event_category': 'engagement',
+            'event_label': href
+          });
+        }
+      } catch (err) {
+        console.warn('GA4 Phone tracking failed:', err);
+      }
+      try {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Contact', {
+            'content_name': 'phone',
+            'content_category': 'cta'
+          });
+        }
+      } catch (err) {
+        console.warn('Meta Pixel Phone tracking failed:', err);
+      }
+    }
+  });
+
 });

@@ -1,0 +1,10 @@
+.agents/
+.git/
+.wrangler/
+node_modules/
+graphify-out/
+_scripts/
+*.json
+*.jsonc
+*.xml
+*.txt

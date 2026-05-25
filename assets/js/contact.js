@@ -59,6 +59,25 @@ document.addEventListener('DOMContentLoaded', () => {
           console.log("✅ Webhook fetch succeeded:", response);
           webhookOk = true;
           mode = 'webhook';
+
+          // Track form submission success (GA4 & Meta Pixel) safely
+          try {
+            if (typeof gtag === 'function') {
+              gtag('event', 'generate_lead', {
+                'event_category': 'engagement',
+                'event_label': 'contact_form'
+              });
+            }
+          } catch (e) {
+            console.warn('GA4 lead tracking failed:', e);
+          }
+          try {
+            if (typeof fbq === 'function') {
+              fbq('track', 'Lead');
+            }
+          } catch (e) {
+            console.warn('Meta Pixel lead tracking failed:', e);
+          }
         } else {
           console.error("❌ Webhook fetch returned non-ok status:", response.status, response.statusText);
         }

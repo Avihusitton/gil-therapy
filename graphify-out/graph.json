@@ -1,0 +1,2212 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "contact.js",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L1",
+      "id": "assets_js_contact_js",
+      "community": 4,
+      "norm_label": "contact.js"
+    },
+    {
+      "label": "SUBJECT_LABELS",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L17",
+      "id": "js_contact_subject_labels",
+      "community": 4,
+      "norm_label": "subject_labels"
+    },
+    {
+      "label": "form",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L25",
+      "id": "js_contact_form",
+      "community": 4,
+      "norm_label": "form"
+    },
+    {
+      "label": "payload",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L32",
+      "id": "js_contact_payload",
+      "community": 4,
+      "norm_label": "payload"
+    },
+    {
+      "label": "submitBtn",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L35",
+      "id": "js_contact_submitbtn",
+      "community": 4,
+      "norm_label": "submitbtn"
+    },
+    {
+      "label": "collect()",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L111",
+      "id": "js_contact_collect",
+      "community": 4,
+      "norm_label": "collect()"
+    },
+    {
+      "label": "validate()",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L132",
+      "id": "js_contact_validate",
+      "community": 4,
+      "norm_label": "validate()"
+    },
+    {
+      "label": "buildMailto()",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L154",
+      "id": "js_contact_buildmailto",
+      "community": 4,
+      "norm_label": "buildmailto()"
+    },
+    {
+      "label": "showError()",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L175",
+      "id": "js_contact_showerror",
+      "community": 4,
+      "norm_label": "showerror()"
+    },
+    {
+      "label": "clearErrors()",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L185",
+      "id": "js_contact_clearerrors",
+      "community": 4,
+      "norm_label": "clearerrors()"
+    },
+    {
+      "label": "showSuccess()",
+      "file_type": "code",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L193",
+      "id": "js_contact_showsuccess",
+      "community": 4,
+      "norm_label": "showsuccess()"
+    },
+    {
+      "label": "main.js",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L1",
+      "id": "assets_js_main_js",
+      "community": 3,
+      "norm_label": "main.js"
+    },
+    {
+      "label": "saved",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L8",
+      "id": "js_main_saved",
+      "community": 3,
+      "norm_label": "saved"
+    },
+    {
+      "label": "toggleBtn",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L18",
+      "id": "js_main_togglebtn",
+      "community": 3,
+      "norm_label": "togglebtn"
+    },
+    {
+      "label": "current",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L21",
+      "id": "js_main_current",
+      "community": 3,
+      "norm_label": "current"
+    },
+    {
+      "label": "hamburger",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L31",
+      "id": "js_main_hamburger",
+      "community": 3,
+      "norm_label": "hamburger"
+    },
+    {
+      "label": "mobileNav",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L32",
+      "id": "js_main_mobilenav",
+      "community": 3,
+      "norm_label": "mobilenav"
+    },
+    {
+      "label": "href",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L66",
+      "id": "js_main_href",
+      "community": 3,
+      "norm_label": "href"
+    },
+    {
+      "label": "revealEls",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L75",
+      "id": "js_main_revealels",
+      "community": 3,
+      "norm_label": "revealels"
+    },
+    {
+      "label": "observer",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L77",
+      "id": "js_main_observer",
+      "community": 3,
+      "norm_label": "observer"
+    },
+    {
+      "label": "item",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L97",
+      "id": "js_main_item",
+      "community": 3,
+      "norm_label": "item"
+    },
+    {
+      "label": "isOpen",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L98",
+      "id": "js_main_isopen",
+      "community": 3,
+      "norm_label": "isopen"
+    },
+    {
+      "label": "target",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L119",
+      "id": "js_main_target",
+      "community": 3,
+      "norm_label": "target"
+    },
+    {
+      "label": "siteNav",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L130",
+      "id": "js_main_sitenav",
+      "community": 3,
+      "norm_label": "sitenav"
+    },
+    {
+      "label": "anchor",
+      "file_type": "code",
+      "source_file": "assets/js/main.js",
+      "source_location": "L141",
+      "id": "js_main_anchor",
+      "community": 3,
+      "norm_label": "anchor"
+    },
+    {
+      "label": "schema.js",
+      "file_type": "code",
+      "source_file": "assets/js/schema.js",
+      "source_location": "L1",
+      "id": "assets_js_schema_js",
+      "community": 11,
+      "norm_label": "schema.js"
+    },
+    {
+      "label": "faq()",
+      "file_type": "code",
+      "source_file": "assets/js/schema.js",
+      "source_location": "L168",
+      "id": "js_schema_faq",
+      "community": 11,
+      "norm_label": "faq()"
+    },
+    {
+      "label": "architecture.md",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L1",
+      "id": "architecture_md",
+      "community": 0,
+      "norm_label": "architecture.md"
+    },
+    {
+      "label": "architecture.md \u2014 \u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea \u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8 | \u05d2\u05d9\u05dc \u05e1\u05d9\u05d8\u05d5\u05df \u2014 \u05de\u05d8\u05e4\u05dc\u05ea \u05e8\u05d2\u05e9\u05d9\u05ea",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L1",
+      "id": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "community": 0,
+      "norm_label": "architecture.md \u2014 \u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea \u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8 | \u05d2\u05d9\u05dc \u05e1\u05d9\u05d8\u05d5\u05df \u2014 \u05de\u05d8\u05e4\u05dc\u05ea \u05e8\u05d2\u05e9\u05d9\u05ea"
+    },
+    {
+      "label": "\u05de\u05d8\u05e8\u05ea \u05d4\u05d0\u05ea\u05e8",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L9",
+      "id": "gil_architecture_\u05de\u05d8\u05e8\u05ea_\u05d4\u05d0\u05ea\u05e8",
+      "community": 0,
+      "norm_label": "\u05de\u05d8\u05e8\u05ea \u05d4\u05d0\u05ea\u05e8"
+    },
+    {
+      "label": "\u05e7\u05d4\u05dc \u05d4\u05d9\u05e2\u05d3",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L21",
+      "id": "gil_architecture_\u05e7\u05d4\u05dc_\u05d4\u05d9\u05e2\u05d3",
+      "community": 10,
+      "norm_label": "\u05e7\u05d4\u05dc \u05d4\u05d9\u05e2\u05d3"
+    },
+    {
+      "label": "\u05e8\u05d0\u05e9\u05d9:",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L23",
+      "id": "gil_architecture_\u05e8\u05d0\u05e9\u05d9",
+      "community": 10,
+      "norm_label": "\u05e8\u05d0\u05e9\u05d9:"
+    },
+    {
+      "label": "\u05de\u05e9\u05e0\u05d9:",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L27",
+      "id": "gil_architecture_\u05de\u05e9\u05e0\u05d9",
+      "community": 10,
+      "norm_label": "\u05de\u05e9\u05e0\u05d9:"
+    },
+    {
+      "label": "\u05e4\u05e8\u05e1\u05d5\u05e0\u05d5\u05ea:",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L31",
+      "id": "gil_architecture_\u05e4\u05e8\u05e1\u05d5\u05e0\u05d5\u05ea",
+      "community": 10,
+      "norm_label": "\u05e4\u05e8\u05e1\u05d5\u05e0\u05d5\u05ea:"
+    },
+    {
+      "label": "\u05e4\u05e8\u05d8\u05d9 \u05d4\u05de\u05d8\u05e4\u05dc\u05ea",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L39",
+      "id": "gil_architecture_\u05e4\u05e8\u05d8\u05d9_\u05d4\u05de\u05d8\u05e4\u05dc\u05ea",
+      "community": 0,
+      "norm_label": "\u05e4\u05e8\u05d8\u05d9 \u05d4\u05de\u05d8\u05e4\u05dc\u05ea"
+    },
+    {
+      "label": "code:block1 (\u05e9\u05dd: \u05d2\u05d9\u05dc \u05e1\u05d9\u05d8\u05d5\u05df)",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L41",
+      "id": "gil_architecture_codeblock_1",
+      "community": 0,
+      "norm_label": "code:block1 (\u05e9\u05dd: \u05d2\u05d9\u05dc \u05e1\u05d9\u05d8\u05d5\u05df)"
+    },
+    {
+      "label": "\u05d4\u05d9\u05e8\u05e8\u05db\u05d9\u05d9\u05ea \u05d4\u05d3\u05e4\u05d9\u05dd",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L56",
+      "id": "gil_architecture_\u05d4\u05d9\u05e8\u05e8\u05db\u05d9\u05d9\u05ea_\u05d4\u05d3\u05e4\u05d9\u05dd",
+      "community": 0,
+      "norm_label": "\u05d4\u05d9\u05e8\u05e8\u05db\u05d9\u05d9\u05ea \u05d4\u05d3\u05e4\u05d9\u05dd"
+    },
+    {
+      "label": "code:block2 (index.html          \u2014 \u05d3\u05e3 \u05d4\u05d1\u05d9\u05ea | \u05de\u05d9 \u05d0\u05e0\u05d9, \u05e9\u05d9\u05e8\u05d5\u05ea\u05d9\u05dd, CTA)",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L58",
+      "id": "gil_architecture_codeblock_2",
+      "community": 0,
+      "norm_label": "code:block2 (index.html          \u2014 \u05d3\u05e3 \u05d4\u05d1\u05d9\u05ea | \u05de\u05d9 \u05d0\u05e0\u05d9, \u05e9\u05d9\u05e8\u05d5\u05ea\u05d9\u05dd, cta)"
+    },
+    {
+      "label": "\u05de\u05d1\u05e0\u05d4 \u05ea\u05d9\u05e7\u05d9\u05d5\u05ea",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L68",
+      "id": "gil_architecture_\u05de\u05d1\u05e0\u05d4_\u05ea\u05d9\u05e7\u05d9\u05d5\u05ea",
+      "community": 0,
+      "norm_label": "\u05de\u05d1\u05e0\u05d4 \u05ea\u05d9\u05e7\u05d9\u05d5\u05ea"
+    },
+    {
+      "label": "code:block3 (/                           \u05e9\u05d5\u05e8\u05e9 \u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8)",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L70",
+      "id": "gil_architecture_codeblock_3",
+      "community": 0,
+      "norm_label": "code:block3 (/                           \u05e9\u05d5\u05e8\u05e9 \u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8)"
+    },
+    {
+      "label": "\u05e7\u05d1\u05e6\u05d9 CSS",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L97",
+      "id": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_css",
+      "community": 9,
+      "norm_label": "\u05e7\u05d1\u05e6\u05d9 css"
+    },
+    {
+      "label": "`assets/css/tokens.css`",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L99",
+      "id": "gil_architecture_assets_css_tokens_css",
+      "community": 9,
+      "norm_label": "`assets/css/tokens.css`"
+    },
+    {
+      "label": "`assets/css/base.css`",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L109",
+      "id": "gil_architecture_assets_css_base_css",
+      "community": 9,
+      "norm_label": "`assets/css/base.css`"
+    },
+    {
+      "label": "`assets/css/components.css`",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L118",
+      "id": "gil_architecture_assets_css_components_css",
+      "community": 9,
+      "norm_label": "`assets/css/components.css`"
+    },
+    {
+      "label": "\u05e7\u05d1\u05e6\u05d9 JS",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L135",
+      "id": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_js",
+      "community": 0,
+      "norm_label": "\u05e7\u05d1\u05e6\u05d9 js"
+    },
+    {
+      "label": "`assets/js/main.js`",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L137",
+      "id": "gil_architecture_assets_js_main_js",
+      "community": 0,
+      "norm_label": "`assets/js/main.js`"
+    },
+    {
+      "label": "`assets/js/contact.js`",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L144",
+      "id": "gil_architecture_assets_js_contact_js",
+      "community": 0,
+      "norm_label": "`assets/js/contact.js`"
+    },
+    {
+      "label": "\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea SEO",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L152",
+      "id": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_seo",
+      "community": 0,
+      "norm_label": "\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea seo"
+    },
+    {
+      "label": "\u05de\u05d8\u05e8\u05ea \u05db\u05dc \u05d3\u05e3:",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L154",
+      "id": "gil_architecture_\u05de\u05d8\u05e8\u05ea_\u05db\u05dc_\u05d3\u05e3",
+      "community": 0,
+      "norm_label": "\u05de\u05d8\u05e8\u05ea \u05db\u05dc \u05d3\u05e3:"
+    },
+    {
+      "label": "Long-tail keywords \u05dc\u05e9\u05d9\u05dc\u05d5\u05d1:",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L164",
+      "id": "gil_architecture_long_tail_keywords_\u05dc\u05e9\u05d9\u05dc\u05d5\u05d1",
+      "community": 0,
+      "norm_label": "long-tail keywords \u05dc\u05e9\u05d9\u05dc\u05d5\u05d1:"
+    },
+    {
+      "label": "\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea:",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L173",
+      "id": "gil_architecture_\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea",
+      "community": 0,
+      "norm_label": "\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea:"
+    },
+    {
+      "label": "\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea Schema",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L182",
+      "id": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_schema",
+      "community": 6,
+      "norm_label": "\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea schema"
+    },
+    {
+      "label": "`Person` (\u05d1\u05db\u05dc \u05d4\u05d3\u05e4\u05d9\u05dd):",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L186",
+      "id": "gil_architecture_person_\u05d1\u05db\u05dc_\u05d4\u05d3\u05e4\u05d9\u05dd",
+      "community": 6,
+      "norm_label": "`person` (\u05d1\u05db\u05dc \u05d4\u05d3\u05e4\u05d9\u05dd):"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L187",
+      "id": "gil_architecture_codeblock_4",
+      "community": 6,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "`MedicalBusiness` (index.html, contact.html):",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L196",
+      "id": "gil_architecture_medicalbusiness_index_html_contact_html",
+      "community": 6,
+      "norm_label": "`medicalbusiness` (index.html, contact.html):"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L197",
+      "id": "gil_architecture_codeblock_5",
+      "community": 6,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "`Service` (children-therapy.html, adult-therapy.html):",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L207",
+      "id": "gil_architecture_service_children_therapy_html_adult_therapy_html",
+      "community": 6,
+      "norm_label": "`service` (children-therapy.html, adult-therapy.html):"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L208",
+      "id": "gil_architecture_codeblock_6",
+      "community": 6,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "`FAQPage` (children-therapy.html, adult-therapy.html):",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L216",
+      "id": "gil_architecture_faqpage_children_therapy_html_adult_therapy_html",
+      "community": 6,
+      "norm_label": "`faqpage` (children-therapy.html, adult-therapy.html):"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L217",
+      "id": "gil_architecture_codeblock_7",
+      "community": 6,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea \u05e0\u05d2\u05d9\u05e9\u05d5\u05ea",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L226",
+      "id": "gil_architecture_\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea_\u05e0\u05d2\u05d9\u05e9\u05d5\u05ea",
+      "community": 0,
+      "norm_label": "\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea \u05e0\u05d2\u05d9\u05e9\u05d5\u05ea"
+    },
+    {
+      "label": "\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea \u05d1\u05d9\u05e6\u05d5\u05e2\u05d9\u05dd",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L240",
+      "id": "gil_architecture_\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea_\u05d1\u05d9\u05e6\u05d5\u05e2\u05d9\u05dd",
+      "community": 0,
+      "norm_label": "\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea \u05d1\u05d9\u05e6\u05d5\u05e2\u05d9\u05dd"
+    },
+    {
+      "label": "\u05e9\u05d9\u05d8\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05d5\u05e7\u05dc\u05d9\u05ea \u05d1\u05dc\u05d1\u05d3",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L254",
+      "id": "gil_architecture_\u05e9\u05d9\u05d8\u05ea_\u05e2\u05d1\u05d5\u05d3\u05d4_\u05dc\u05d5\u05e7\u05dc\u05d9\u05ea_\u05d1\u05dc\u05d1\u05d3",
+      "community": 0,
+      "norm_label": "\u05e9\u05d9\u05d8\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05d5\u05e7\u05dc\u05d9\u05ea \u05d1\u05dc\u05d1\u05d3"
+    },
+    {
+      "label": "code:block8 (\u2705 \u05de\u05d5\u05ea\u05e8:)",
+      "file_type": "document",
+      "source_file": "architecture.md",
+      "source_location": "L256",
+      "id": "gil_architecture_codeblock_8",
+      "community": 0,
+      "norm_label": "code:block8 (\u2705 \u05de\u05d5\u05ea\u05e8:)"
+    },
+    {
+      "label": "audit.md",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L1",
+      "id": "audit_md",
+      "community": 1,
+      "norm_label": "audit.md"
+    },
+    {
+      "label": "audit.md \u2014 \u05d1\u05e7\u05e8\u05ea \u05d0\u05d9\u05db\u05d5\u05ea | \u05d2\u05d9\u05dc \u05e1\u05d9\u05d8\u05d5\u05df \u2014 \u05de\u05d8\u05e4\u05dc\u05ea \u05e8\u05d2\u05e9\u05d9\u05ea",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L1",
+      "id": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "community": 1,
+      "norm_label": "audit.md \u2014 \u05d1\u05e7\u05e8\u05ea \u05d0\u05d9\u05db\u05d5\u05ea | \u05d2\u05d9\u05dc \u05e1\u05d9\u05d8\u05d5\u05df \u2014 \u05de\u05d8\u05e4\u05dc\u05ea \u05e8\u05d2\u05e9\u05d9\u05ea"
+    },
+    {
+      "label": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05db\u05dc\u05dc\u05d9",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L8",
+      "id": "gil_audit_\u05e1\u05d8\u05d8\u05d5\u05e1_\u05db\u05dc\u05dc\u05d9",
+      "community": 1,
+      "norm_label": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05db\u05dc\u05dc\u05d9"
+    },
+    {
+      "label": "1. Design System \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L29",
+      "id": "gil_audit_1_design_system",
+      "community": 1,
+      "norm_label": "1. design system \u2705"
+    },
+    {
+      "label": "2. RTL \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L45",
+      "id": "gil_audit_2_rtl",
+      "community": 1,
+      "norm_label": "2. rtl \u2705"
+    },
+    {
+      "label": "3. Mobile Responsiveness \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L56",
+      "id": "gil_audit_3_mobile_responsiveness",
+      "community": 1,
+      "norm_label": "3. mobile responsiveness \u2705"
+    },
+    {
+      "label": "4. SEO \u2014 On-Page \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L69",
+      "id": "gil_audit_4_seo_on_page",
+      "community": 1,
+      "norm_label": "4. seo \u2014 on-page \u2705"
+    },
+    {
+      "label": "5. AI Search Readiness \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L82",
+      "id": "gil_audit_5_ai_search_readiness",
+      "community": 1,
+      "norm_label": "5. ai search readiness \u2705"
+    },
+    {
+      "label": "6. Accessibility \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L92",
+      "id": "gil_audit_6_accessibility",
+      "community": 1,
+      "norm_label": "6. accessibility \u2705"
+    },
+    {
+      "label": "7. Performance \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L111",
+      "id": "gil_audit_7_performance",
+      "community": 1,
+      "norm_label": "7. performance \u2705"
+    },
+    {
+      "label": "8. Structured Data / Schema \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L125",
+      "id": "gil_audit_8_structured_data_schema",
+      "community": 1,
+      "norm_label": "8. structured data / schema \u2705"
+    },
+    {
+      "label": "9. Internal Linking \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L137",
+      "id": "gil_audit_9_internal_linking",
+      "community": 1,
+      "norm_label": "9. internal linking \u2705"
+    },
+    {
+      "label": "10. Content Quality \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L147",
+      "id": "gil_audit_10_content_quality",
+      "community": 1,
+      "norm_label": "10. content quality \u2705"
+    },
+    {
+      "label": "11. Forms and Contact \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L161",
+      "id": "gil_audit_11_forms_and_contact",
+      "community": 1,
+      "norm_label": "11. forms and contact \u2705"
+    },
+    {
+      "label": "12. Final Launch Readiness \u2705",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L174",
+      "id": "gil_audit_12_final_launch_readiness",
+      "community": 1,
+      "norm_label": "12. final launch readiness \u2705"
+    },
+    {
+      "label": "\u26a0\ufe0f \u05e0\u05d3\u05e8\u05e9 \u05dc\u05e4\u05e0\u05d9 \u05d4\u05e9\u05e7\u05d4:",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L185",
+      "id": "gil_audit_\u05e0\u05d3\u05e8\u05e9_\u05dc\u05e4\u05e0\u05d9_\u05d4\u05e9\u05e7\u05d4",
+      "community": 1,
+      "norm_label": "\u26a0\ufe0f \u05e0\u05d3\u05e8\u05e9 \u05dc\u05e4\u05e0\u05d9 \u05d4\u05e9\u05e7\u05d4:"
+    },
+    {
+      "label": "\ud83d\udd12 Git Lock Confirmation \u2014 \u05d0\u05d9\u05de\u05d5\u05ea \u05e7\u05e8\u05d9\u05d8\u05d9",
+      "file_type": "document",
+      "source_file": "audit.md",
+      "source_location": "L205",
+      "id": "gil_audit_git_lock_confirmation_\u05d0\u05d9\u05de\u05d5\u05ea_\u05e7\u05e8\u05d9\u05d8\u05d9",
+      "community": 1,
+      "norm_label": "\ud83d\udd12 git lock confirmation \u2014 \u05d0\u05d9\u05de\u05d5\u05ea \u05e7\u05e8\u05d9\u05d8\u05d9"
+    },
+    {
+      "label": "product-context.md",
+      "file_type": "document",
+      "source_file": "product-context.md",
+      "source_location": "L1",
+      "id": "product_context_md",
+      "community": 7,
+      "norm_label": "product-context.md"
+    },
+    {
+      "label": "Product Marketing Context: Gil's Therapy Practice",
+      "file_type": "document",
+      "source_file": "product-context.md",
+      "source_location": "L1",
+      "id": "gil_product_context_product_marketing_context_gil_s_therapy_practice",
+      "community": 7,
+      "norm_label": "product marketing context: gil's therapy practice"
+    },
+    {
+      "label": "The Brand & Creator",
+      "file_type": "document",
+      "source_file": "product-context.md",
+      "source_location": "L3",
+      "id": "gil_product_context_the_brand_creator",
+      "community": 7,
+      "norm_label": "the brand & creator"
+    },
+    {
+      "label": "Target Audience",
+      "file_type": "document",
+      "source_file": "product-context.md",
+      "source_location": "L9",
+      "id": "gil_product_context_target_audience",
+      "community": 7,
+      "norm_label": "target audience"
+    },
+    {
+      "label": "Tone of Voice",
+      "file_type": "document",
+      "source_file": "product-context.md",
+      "source_location": "L13",
+      "id": "gil_product_context_tone_of_voice",
+      "community": 7,
+      "norm_label": "tone of voice"
+    },
+    {
+      "label": "Primary Call to Action (CTA)",
+      "file_type": "document",
+      "source_file": "product-context.md",
+      "source_location": "L18",
+      "id": "gil_product_context_primary_call_to_action_cta",
+      "community": 7,
+      "norm_label": "primary call to action (cta)"
+    },
+    {
+      "label": "Output Language Rule",
+      "file_type": "document",
+      "source_file": "product-context.md",
+      "source_location": "L23",
+      "id": "gil_product_context_output_language_rule",
+      "community": 7,
+      "norm_label": "output language rule"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 8,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "\u05d2\u05d9\u05dc \u05e1\u05d9\u05d8\u05d5\u05df \u2014 \u05de\u05d8\u05e4\u05dc\u05ea \u05e8\u05d2\u05e9\u05d9\u05ea | M.S.W",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "gil_readme_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea_m_s_w",
+      "community": 8,
+      "norm_label": "\u05d2\u05d9\u05dc \u05e1\u05d9\u05d8\u05d5\u05df \u2014 \u05de\u05d8\u05e4\u05dc\u05ea \u05e8\u05d2\u05e9\u05d9\u05ea | m.s.w"
+    },
+    {
+      "label": "\u05de\u05d1\u05e0\u05d4 \u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "id": "gil_readme_\u05de\u05d1\u05e0\u05d4_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8",
+      "community": 8,
+      "norm_label": "\u05de\u05d1\u05e0\u05d4 \u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8"
+    },
+    {
+      "label": "\u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "id": "gil_readme_\u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea",
+      "community": 8,
+      "norm_label": "\u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea"
+    },
+    {
+      "label": "\u05d9\u05e6\u05d9\u05e8\u05ea \u05e7\u05e9\u05e8",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L21",
+      "id": "gil_readme_\u05d9\u05e6\u05d9\u05e8\u05ea_\u05e7\u05e9\u05e8",
+      "community": 8,
+      "norm_label": "\u05d9\u05e6\u05d9\u05e8\u05ea \u05e7\u05e9\u05e8"
+    },
+    {
+      "label": "RULES.md",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L1",
+      "id": "rules_md",
+      "community": 2,
+      "norm_label": "rules.md"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L1",
+      "id": "gil_rules_claude_md",
+      "community": 2,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "Project Overview",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L5",
+      "id": "gil_rules_project_overview",
+      "community": 2,
+      "norm_label": "project overview"
+    },
+    {
+      "label": "code:block1 (index.html  about.html  children-therapy.html  adult-therapy)",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L9",
+      "id": "gil_rules_codeblock_1",
+      "community": 2,
+      "norm_label": "code:block1 (index.html  about.html  children-therapy.html  adult-therapy)"
+    },
+    {
+      "label": "Local development",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L13",
+      "id": "gil_rules_local_development",
+      "community": 2,
+      "norm_label": "local development"
+    },
+    {
+      "label": "code:bash (# preview the site)",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L17",
+      "id": "gil_rules_codeblock_2",
+      "community": 2,
+      "norm_label": "code:bash (# preview the site)"
+    },
+    {
+      "label": "CRITICAL \u2014 git is locked",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L27",
+      "id": "gil_rules_critical_git_is_locked",
+      "community": 2,
+      "norm_label": "critical \u2014 git is locked"
+    },
+    {
+      "label": "Big-picture architecture",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L31",
+      "id": "gil_rules_big_picture_architecture",
+      "community": 2,
+      "norm_label": "big-picture architecture"
+    },
+    {
+      "label": "CSS chain (order is mandatory)",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L33",
+      "id": "gil_rules_css_chain_order_is_mandatory",
+      "community": 2,
+      "norm_label": "css chain (order is mandatory)"
+    },
+    {
+      "label": "JS files",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L42",
+      "id": "gil_rules_js_files",
+      "community": 2,
+      "norm_label": "js files"
+    },
+    {
+      "label": "Dark-mode flash prevention",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L48",
+      "id": "gil_rules_dark_mode_flash_prevention",
+      "community": 2,
+      "norm_label": "dark-mode flash prevention"
+    },
+    {
+      "label": "Multi-agent file scopes",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L51",
+      "id": "gil_rules_multi_agent_file_scopes",
+      "community": 2,
+      "norm_label": "multi-agent file scopes"
+    },
+    {
+      "label": "Brand & content constraints",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L65",
+      "id": "gil_rules_brand_content_constraints",
+      "community": 2,
+      "norm_label": "brand & content constraints"
+    },
+    {
+      "label": "Frozen identifiers \u2014 do not modify without an explicit user request",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L77",
+      "id": "gil_rules_frozen_identifiers_do_not_modify_without_an_explicit_user_request",
+      "community": 2,
+      "norm_label": "frozen identifiers \u2014 do not modify without an explicit user request"
+    },
+    {
+      "label": "Status tracking docs",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L89",
+      "id": "gil_rules_status_tracking_docs",
+      "community": 2,
+      "norm_label": "status tracking docs"
+    },
+    {
+      "label": "\ud83d\udee1\ufe0f Architecture & Skill Policy",
+      "file_type": "document",
+      "source_file": "RULES.md",
+      "source_location": "L96",
+      "id": "gil_rules_architecture_skill_policy",
+      "community": 2,
+      "norm_label": "\ud83d\udee1\ufe0f architecture & skill policy"
+    },
+    {
+      "label": "webhook-contract.md",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L1",
+      "id": "webhook_contract_md",
+      "community": 5,
+      "norm_label": "webhook-contract.md"
+    },
+    {
+      "label": "Webhook Contract: Contact Form Integration",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L1",
+      "id": "gil_webhook_contract_webhook_contract_contact_form_integration",
+      "community": 5,
+      "norm_label": "webhook contract: contact form integration"
+    },
+    {
+      "label": "1. Request Specification",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L5",
+      "id": "gil_webhook_contract_1_request_specification",
+      "community": 5,
+      "norm_label": "1. request specification"
+    },
+    {
+      "label": "JSON Payload Schema",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L10",
+      "id": "gil_webhook_contract_json_payload_schema",
+      "community": 5,
+      "norm_label": "json payload schema"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L11",
+      "id": "gil_webhook_contract_codeblock_1",
+      "community": 5,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "2. Response Specification",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L24",
+      "id": "gil_webhook_contract_2_response_specification",
+      "community": 5,
+      "norm_label": "2. response specification"
+    },
+    {
+      "label": "Success Response",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L27",
+      "id": "gil_webhook_contract_success_response",
+      "community": 5,
+      "norm_label": "success response"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L28",
+      "id": "gil_webhook_contract_codeblock_2",
+      "community": 5,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "Error Response",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L34",
+      "id": "gil_webhook_contract_error_response",
+      "community": 5,
+      "norm_label": "error response"
+    },
+    {
+      "label": "code:json ({)",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L35",
+      "id": "gil_webhook_contract_codeblock_3",
+      "community": 5,
+      "norm_label": "code:json ({)"
+    },
+    {
+      "label": "3. Implementation Rules",
+      "file_type": "document",
+      "source_file": "webhook-contract.md",
+      "source_location": "L42",
+      "id": "gil_webhook_contract_3_implementation_rules",
+      "community": 5,
+      "norm_label": "3. implementation rules"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_subject_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_form",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_payload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_submitbtn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_collect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L132",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_validate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L154",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_buildmailto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_showerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_clearerrors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L193",
+      "weight": 1.0,
+      "source": "assets_js_contact_js",
+      "target": "js_contact_showsuccess",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/contact.js",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "js_contact_validate",
+      "target": "js_contact_showerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_saved",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_togglebtn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_current",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_hamburger",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_mobilenav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_href",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_revealels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_observer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_item",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_isopen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L130",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_sitenav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/main.js",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "assets_js_main_js",
+      "target": "js_main_anchor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "assets/js/schema.js",
+      "source_location": "L168",
+      "weight": 1.0,
+      "source": "assets_js_schema_js",
+      "target": "js_schema_faq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "architecture_md",
+      "target": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05de\u05d8\u05e8\u05ea_\u05d4\u05d0\u05ea\u05e8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05e7\u05d4\u05dc_\u05d4\u05d9\u05e2\u05d3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05e4\u05e8\u05d8\u05d9_\u05d4\u05de\u05d8\u05e4\u05dc\u05ea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05d4\u05d9\u05e8\u05e8\u05db\u05d9\u05d9\u05ea_\u05d4\u05d3\u05e4\u05d9\u05dd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05de\u05d1\u05e0\u05d4_\u05ea\u05d9\u05e7\u05d9\u05d5\u05ea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_css",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_seo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L182",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L226",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea_\u05e0\u05d2\u05d9\u05e9\u05d5\u05ea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L240",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea_\u05d1\u05d9\u05e6\u05d5\u05e2\u05d9\u05dd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L254",
+      "weight": 1.0,
+      "source": "gil_architecture_architecture_md_\u05d0\u05e8\u05db\u05d9\u05d8\u05e7\u05d8\u05d5\u05e8\u05ea_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_architecture_\u05e9\u05d9\u05d8\u05ea_\u05e2\u05d1\u05d5\u05d3\u05d4_\u05dc\u05d5\u05e7\u05dc\u05d9\u05ea_\u05d1\u05dc\u05d1\u05d3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e7\u05d4\u05dc_\u05d4\u05d9\u05e2\u05d3",
+      "target": "gil_architecture_\u05e8\u05d0\u05e9\u05d9",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e7\u05d4\u05dc_\u05d4\u05d9\u05e2\u05d3",
+      "target": "gil_architecture_\u05de\u05e9\u05e0\u05d9",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e7\u05d4\u05dc_\u05d4\u05d9\u05e2\u05d3",
+      "target": "gil_architecture_\u05e4\u05e8\u05e1\u05d5\u05e0\u05d5\u05ea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e4\u05e8\u05d8\u05d9_\u05d4\u05de\u05d8\u05e4\u05dc\u05ea",
+      "target": "gil_architecture_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05d4\u05d9\u05e8\u05e8\u05db\u05d9\u05d9\u05ea_\u05d4\u05d3\u05e4\u05d9\u05dd",
+      "target": "gil_architecture_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05de\u05d1\u05e0\u05d4_\u05ea\u05d9\u05e7\u05d9\u05d5\u05ea",
+      "target": "gil_architecture_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_css",
+      "target": "gil_architecture_assets_css_tokens_css",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_css",
+      "target": "gil_architecture_assets_css_base_css",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_css",
+      "target": "gil_architecture_assets_css_components_css",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L137",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_js",
+      "target": "gil_architecture_assets_js_main_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e7\u05d1\u05e6\u05d9_js",
+      "target": "gil_architecture_assets_js_contact_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L154",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_seo",
+      "target": "gil_architecture_\u05de\u05d8\u05e8\u05ea_\u05db\u05dc_\u05d3\u05e3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_seo",
+      "target": "gil_architecture_long_tail_keywords_\u05dc\u05e9\u05d9\u05dc\u05d5\u05d1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L173",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_seo",
+      "target": "gil_architecture_\u05e2\u05e7\u05e8\u05d5\u05e0\u05d5\u05ea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_schema",
+      "target": "gil_architecture_person_\u05d1\u05db\u05dc_\u05d4\u05d3\u05e4\u05d9\u05dd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L196",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_schema",
+      "target": "gil_architecture_medicalbusiness_index_html_contact_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L207",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_schema",
+      "target": "gil_architecture_service_children_therapy_html_adult_therapy_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L216",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d9\u05ea_schema",
+      "target": "gil_architecture_faqpage_children_therapy_html_adult_therapy_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L187",
+      "weight": 1.0,
+      "source": "gil_architecture_person_\u05d1\u05db\u05dc_\u05d4\u05d3\u05e4\u05d9\u05dd",
+      "target": "gil_architecture_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L197",
+      "weight": 1.0,
+      "source": "gil_architecture_medicalbusiness_index_html_contact_html",
+      "target": "gil_architecture_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L208",
+      "weight": 1.0,
+      "source": "gil_architecture_service_children_therapy_html_adult_therapy_html",
+      "target": "gil_architecture_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L217",
+      "weight": 1.0,
+      "source": "gil_architecture_faqpage_children_therapy_html_adult_therapy_html",
+      "target": "gil_architecture_codeblock_7",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "architecture.md",
+      "source_location": "L256",
+      "weight": 1.0,
+      "source": "gil_architecture_\u05e9\u05d9\u05d8\u05ea_\u05e2\u05d1\u05d5\u05d3\u05d4_\u05dc\u05d5\u05e7\u05dc\u05d9\u05ea_\u05d1\u05dc\u05d1\u05d3",
+      "target": "gil_architecture_codeblock_8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "audit_md",
+      "target": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_\u05e1\u05d8\u05d8\u05d5\u05e1_\u05db\u05dc\u05dc\u05d9",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_1_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_2_rtl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_3_mobile_responsiveness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_4_seo_on_page",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_5_ai_search_readiness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_6_accessibility",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_7_performance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_8_structured_data_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L137",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_9_internal_linking",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_10_content_quality",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_11_forms_and_contact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_12_final_launch_readiness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L205",
+      "weight": 1.0,
+      "source": "gil_audit_audit_md_\u05d1\u05e7\u05e8\u05ea_\u05d0\u05d9\u05db\u05d5\u05ea_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea",
+      "target": "gil_audit_git_lock_confirmation_\u05d0\u05d9\u05de\u05d5\u05ea_\u05e7\u05e8\u05d9\u05d8\u05d9",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "audit.md",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "gil_audit_12_final_launch_readiness",
+      "target": "gil_audit_\u05e0\u05d3\u05e8\u05e9_\u05dc\u05e4\u05e0\u05d9_\u05d4\u05e9\u05e7\u05d4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "product-context.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "product_context_md",
+      "target": "gil_product_context_product_marketing_context_gil_s_therapy_practice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "product-context.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "gil_product_context_product_marketing_context_gil_s_therapy_practice",
+      "target": "gil_product_context_the_brand_creator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "product-context.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "gil_product_context_product_marketing_context_gil_s_therapy_practice",
+      "target": "gil_product_context_target_audience",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "product-context.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "gil_product_context_product_marketing_context_gil_s_therapy_practice",
+      "target": "gil_product_context_tone_of_voice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "product-context.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "gil_product_context_product_marketing_context_gil_s_therapy_practice",
+      "target": "gil_product_context_primary_call_to_action_cta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "product-context.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "gil_product_context_product_marketing_context_gil_s_therapy_practice",
+      "target": "gil_product_context_output_language_rule",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "gil_readme_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea_m_s_w",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "gil_readme_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea_m_s_w",
+      "target": "gil_readme_\u05de\u05d1\u05e0\u05d4_\u05d4\u05e4\u05e8\u05d5\u05d9\u05e7\u05d8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "gil_readme_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea_m_s_w",
+      "target": "gil_readme_\u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "gil_readme_\u05d2\u05d9\u05dc_\u05e1\u05d9\u05d8\u05d5\u05df_\u05de\u05d8\u05e4\u05dc\u05ea_\u05e8\u05d2\u05e9\u05d9\u05ea_m_s_w",
+      "target": "gil_readme_\u05d9\u05e6\u05d9\u05e8\u05ea_\u05e7\u05e9\u05e8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "rules_md",
+      "target": "gil_rules_claude_md",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "gil_rules_claude_md",
+      "target": "gil_rules_project_overview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "gil_rules_claude_md",
+      "target": "gil_rules_local_development",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gil_rules_claude_md",
+      "target": "gil_rules_critical_git_is_locked",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gil_rules_claude_md",
+      "target": "gil_rules_big_picture_architecture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "gil_rules_claude_md",
+      "target": "gil_rules_brand_content_constraints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "gil_rules_claude_md",
+      "target": "gil_rules_frozen_identifiers_do_not_modify_without_an_explicit_user_request",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "gil_rules_claude_md",
+      "target": "gil_rules_status_tracking_docs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "gil_rules_claude_md",
+      "target": "gil_rules_architecture_skill_policy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "gil_rules_project_overview",
+      "target": "gil_rules_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "gil_rules_local_development",
+      "target": "gil_rules_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "gil_rules_big_picture_architecture",
+      "target": "gil_rules_css_chain_order_is_mandatory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "gil_rules_big_picture_architecture",
+      "target": "gil_rules_js_files",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "gil_rules_big_picture_architecture",
+      "target": "gil_rules_dark_mode_flash_prevention",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "RULES.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "gil_rules_big_picture_architecture",
+      "target": "gil_rules_multi_agent_file_scopes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "webhook_contract_md",
+      "target": "gil_webhook_contract_webhook_contract_contact_form_integration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_webhook_contract_contact_form_integration",
+      "target": "gil_webhook_contract_1_request_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_webhook_contract_contact_form_integration",
+      "target": "gil_webhook_contract_2_response_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_webhook_contract_contact_form_integration",
+      "target": "gil_webhook_contract_3_implementation_rules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_1_request_specification",
+      "target": "gil_webhook_contract_json_payload_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_json_payload_schema",
+      "target": "gil_webhook_contract_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_2_response_specification",
+      "target": "gil_webhook_contract_success_response",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_2_response_specification",
+      "target": "gil_webhook_contract_error_response",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_success_response",
+      "target": "gil_webhook_contract_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhook-contract.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "gil_webhook_contract_error_response",
+      "target": "gil_webhook_contract_codeblock_3",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "e4f1b7c236a35c29ff61a8d1511ab1f3ce88f567"
+}
