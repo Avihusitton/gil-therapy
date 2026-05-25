@@ -1,0 +1,26 @@
+# Ignore all files by default
+*
+
+# Allow directories to be traversed
+!assets/
+!assets/css/
+!assets/js/
+!assets/images/
+!assets/images/ui/
+!assets/images/og/
+
+# Allow specific public files in public/ root
+!*.html
+!robots.txt
+!sitemap.xml
+!llms.txt
+
+# Allow CSS and JS assets
+!assets/css/*.css
+!assets/js/*.js
+
+# Allow image assets
+!assets/images/logo.svg
+!assets/images/ui/*.jpg
+!assets/images/ui/*.webp
+!assets/images/og/*.jpg
