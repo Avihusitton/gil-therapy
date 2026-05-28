@@ -242,7 +242,4 @@
     '@graph': bundle
   });
   document.head.appendChild(script);
-
-  /* expose for debugging in DevTools */
-  window.__gilsittonSchema = bundle;
 })();
