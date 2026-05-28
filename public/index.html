@@ -86,7 +86,7 @@
       <a href="children-therapy.html">טיפול בילדים</a>
       <a href="adult-therapy.html">טיפול במבוגרים</a>
       <a href="contact.html">יצירת קשר</a>
-        <button class="theme-toggle" aria-label="החלפת מצב תצוגה">
+        <button class="theme-toggle" id="theme-toggle-desktop" aria-label="עבור למצב כהה">
         <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z"/></svg>
         <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
       </button>
@@ -107,7 +107,7 @@
   <a href="adult-therapy.html">טיפול במבוגרים</a>
   <a href="contact.html">יצירת קשר</a>
   <a href="contact.html" class="btn btn-primary mt-4">לתיאום פגישה ראשונה</a>
-    <button class="theme-toggle" aria-label="החלפת מצב תצוגה" style="justify-content:flex-start;padding-inline:0;gap:8px;">
+    <button class="theme-toggle" id="theme-toggle-mobile" aria-label="עבור למצב כהה" style="justify-content:flex-start;padding-inline:0;gap:8px;">
     <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z"/></svg>
     <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
     <span style="font-size:var(--text-lg);font-weight:600;color:var(--color-text);">מצב תצוגה</span>
@@ -287,39 +287,49 @@
       </div>
       <div class="faq-list">
         <div class="faq-item reveal">
-          <button class="faq-question" aria-expanded="false">
+          <button class="faq-question" aria-expanded="false"
+                  id="faq-q-1" aria-controls="faq-a-1">
             מהי שיטת "מדברים ביחד"?
             <span class="faq-icon" aria-hidden="true"></span>
           </button>
-          <div class="faq-answer" role="region">גישה טיפולית לילדים המשתמשת בשפת הדמיון, הסיפור והמשחק לעיבוד רגשי. הילד מתבטא בדרכו הטבעית — ובכך מגיע לרגשות עמוקים בלי לחץ ובלי עימות ישיר.</div>
+          <div class="faq-answer" id="faq-a-1"
+               role="region" aria-labelledby="faq-q-1">גישה טיפולית לילדים המשתמשת בשפת הדמיון, הסיפור והמשחק לעיבוד רגשי. הילד מתבטא בדרכו הטבעית — ובכך מגיע לרגשות עמוקים בלי לחץ ובלי עימות ישיר.</div>
         </div>
         <div class="faq-item reveal">
-          <button class="faq-question" aria-expanded="false">
+          <button class="faq-question" aria-expanded="false"
+                  id="faq-q-2" aria-controls="faq-a-2">
             האם ההורים משתתפים בטיפול?
             <span class="faq-icon" aria-hidden="true"></span>
           </button>
-          <div class="faq-answer" role="region">כן — ליווי הורים הוא חלק אינטגרלי. לאורך הטיפול נקיים שיחות הורים כדי לשתף, להדריך, ולחזק את הקשר בין ההורה לילד.</div>
+          <div class="faq-answer" id="faq-a-2"
+               role="region" aria-labelledby="faq-q-2">כן — ליווי הורים הוא חלק אינטגרלי. לאורך הטיפול נקיים שיחות הורים כדי לשתף, להדריך, ולחזק את הקשר בין ההורה לילד.</div>
         </div>
         <div class="faq-item reveal">
-          <button class="faq-question" aria-expanded="false">
+          <button class="faq-question" aria-expanded="false"
+                  id="faq-q-3" aria-controls="faq-a-3">
             האם אפשר לקבל טיפול בזום?
             <span class="faq-icon" aria-hidden="true"></span>
           </button>
-          <div class="faq-answer" role="region">כן — גיל מעניקה טיפול בזום לכל הארץ, לילדים ולמבוגרים כאחד. הטיפול יעיל ומאפשר גמישות מרבית.</div>
+          <div class="faq-answer" id="faq-a-3"
+               role="region" aria-labelledby="faq-q-3">כן — גיל מעניקה טיפול בזום לכל הארץ, לילדים ולמבוגרים כאחד. הטיפול יעיל ומאפשר גמישות מרבית.</div>
         </div>
         <div class="faq-item reveal">
-          <button class="faq-question" aria-expanded="false">
+          <button class="faq-question" aria-expanded="false"
+                  id="faq-q-4" aria-controls="faq-a-4">
             איך קובעים שיחת היכרות?
             <span class="faq-icon" aria-hidden="true"></span>
           </button>
-          <div class="faq-answer" role="region">פשוט מאוד — שולחים הודעה בוואטסאפ, מתקשרים, או ממלאים את הטופס. אחרי הפנייה נקבע שיחת היכרות קצרה ללא התחייבות.</div>
+          <div class="faq-answer" id="faq-a-4"
+               role="region" aria-labelledby="faq-q-4">פשוט מאוד — שולחים הודעה בוואטסאפ, מתקשרים, או ממלאים את הטופס. אחרי הפנייה נקבע שיחת היכרות קצרה ללא התחייבות.</div>
         </div>
         <div class="faq-item reveal">
-          <button class="faq-question" aria-expanded="false">
+          <button class="faq-question" aria-expanded="false"
+                  id="faq-q-5" aria-controls="faq-a-5">
             מה ההכשרה של גיל סיטון?
             <span class="faq-icon" aria-hidden="true"></span>
           </button>
-          <div class="faq-answer" role="region">גיל היא עובדת סוציאלית קלינית M.S.W, מטפלת מוסמכת בשיטת "מדברים ביחד", ובוגרת בית הספר למטפלים בשיטת "דרך". לצד ההכשרה — גם אמא.</div>
+          <div class="faq-answer" id="faq-a-5"
+               role="region" aria-labelledby="faq-q-5">גיל היא עובדת סוציאלית קלינית M.S.W, מטפלת מוסמכת בשיטת "מדברים ביחד", ובוגרת בית הספר למטפלים בשיטת "דרך". לצד ההכשרה — גם אמא.</div>
         </div>
       </div>
     </div>
@@ -358,6 +368,7 @@
           <a href="children-therapy.html">טיפול בילדים</a>
           <a href="adult-therapy.html">טיפול במבוגרים</a>
           <a href="contact.html">יצירת קשר</a>
+          <a href="accessibility.html">הצהרת נגישות</a>
         </nav>
       </div>
       <div>
@@ -380,6 +391,8 @@
 
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/schema.js" defer></script>
+<div id="a11y-widget"></div>
+<script src="assets/js/accessibility-widget.js" defer></script>
 <a href="https://wa.me/972587755445?text=שלום+גיל,+אני+רוצה+לשמוע+קצת+יותר"
    class="whatsapp-float"
    target="_blank"

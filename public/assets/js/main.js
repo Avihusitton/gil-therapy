@@ -13,17 +13,28 @@
 document.addEventListener('DOMContentLoaded', function () {
 
   /* ========================
-     Theme Toggle Button
+     Theme Toggle Button — Fix 2: Dynamic aria-label
      ======================== */
-  const toggleBtn = document.querySelector('.theme-toggle');
-  if (toggleBtn) {
+  function updateThemeToggleLabels() {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    const label = isDark ? 'עבור למצב בהיר' : 'עבור למצב כהה';
+    document.querySelectorAll('.theme-toggle').forEach(function (btn) {
+      btn.setAttribute('aria-label', label);
+    });
+  }
+
+  /* Set correct label on page load (theme may already be dark from localStorage) */
+  updateThemeToggleLabels();
+
+  document.querySelectorAll('.theme-toggle').forEach(function (toggleBtn) {
     toggleBtn.addEventListener('click', function () {
       const current = document.documentElement.getAttribute('data-theme');
       const next = current === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
       localStorage.setItem('theme', next);
+      updateThemeToggleLabels();
     });
-  }
+  });
 
   /* ========================
      Mobile Navigation
