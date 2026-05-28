@@ -37,4 +37,11 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="he-IL" href="https://gilsitton.com/contact.html" />
   </url>
+  <url>
+    <loc>https://gilsitton.com/accessibility.html</loc>
+    <lastmod>2026-05-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="he-IL" href="https://gilsitton.com/accessibility.html" />
+  </url>
 </urlset>
