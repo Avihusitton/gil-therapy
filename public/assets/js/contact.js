@@ -3,14 +3,7 @@
    גיל סיטון — מטפלת רגשית
    ============================================================= */
 
-/**
- * Webhook endpoint (Make.com Custom Webhook URL).
- * If left as the placeholder, the form falls back to mailto: so
- * submissions still reach the inbox.
- *
- * Example after deploy:
- *   const WEBHOOK_URL = 'https://hook.make.com/YOUR_WEBHOOK_ID';
- */
+
 const WEBHOOK_URL = "https://hook.eu1.make.com/xac8wtpa12wjh2c3glfktolfowdvrbbw";
 const MAILTO_TO = 'therapy@gilsitton.com';
 
@@ -29,6 +22,14 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
     clearErrors(form);
 
+    // Honeypot check
+    const honeypot = form.querySelector('input[name="website"]')?.value || '';
+    if (honeypot) {
+      showSuccess(form, 'webhook');
+      form.reset();
+      return;
+    }
+
     const payload = collect(form);
     if (!validate(form, payload)) return;
 
@@ -46,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (webhookConfigured) {
       try {
-        console.log("🚀 Sending payload to Make.com:", payload);
+        console.log("🚀 Sending payload to Make.com");
         
         // Send payload according to webhook-contract.md
         const response = await fetch(WEBHOOK_URL, {
@@ -56,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         if (response.ok) {
-          console.log("✅ Webhook fetch succeeded:", response);
+          console.log("✅ Webhook fetch succeeded");
           webhookOk = true;
           mode = 'webhook';
 
@@ -79,11 +80,10 @@ document.addEventListener('DOMContentLoaded', () => {
             console.warn('Meta Pixel lead tracking failed:', e);
           }
         } else {
-          console.error("❌ Webhook fetch returned non-ok status:", response.status, response.statusText);
+          console.error("❌ Webhook fetch returned non-ok status");
         }
       } catch (err) {
-        console.error("❌ Fetch failed details:", err);
-        console.warn('Webhook submit failed — falling back to mailto:', err);
+        console.error("❌ Fetch failed");
       }
     }
 
@@ -125,7 +125,8 @@ function collect(form) {
     reason: SUBJECT_LABELS[subjectKey] || 'לא צוין',
     message: form.querySelector('#contact-message')?.value.trim() || '',
     date: dateStr,
-    time: timeStr
+    time: timeStr,
+    source_token: "gil_therapy_secure_2026"
   };
 }
 

@@ -177,6 +177,9 @@
           </div>
 
           <form class="contact-form" novalidate aria-label="טופס יצירת קשר">
+            <!-- Honeypot — hidden from real users, bots fill it -->
+            <input type="text" name="website" autocomplete="off" tabindex="-1"
+                   style="position:absolute; left:-9999px; opacity:0;" aria-hidden="true">
             <div class="form-group">
               <label class="form-label" for="contact-name">שם מלא <span aria-hidden="true" style="color:var(--color-primary);">*</span></label>
               <input class="form-input" type="text" id="contact-name" name="name" placeholder="השם שלכם" required autocomplete="name">

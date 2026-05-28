@@ -274,6 +274,9 @@
         </div>
 
         <form class="contact-form" novalidate aria-label="טופס יצירת קשר">
+          <!-- Honeypot — hidden from real users, bots fill it -->
+          <input type="text" name="website" autocomplete="off" tabindex="-1"
+                 style="position:absolute; left:-9999px; opacity:0;" aria-hidden="true">
           <input type="hidden" id="contact-subject" name="subject" value="adults">
           
           <div class="form-group">

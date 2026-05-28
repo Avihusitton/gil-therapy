@@ -30,7 +30,7 @@
       '#a11y-fab {',
       '  position: fixed;',
       '  bottom: 24px;',
-      '  left: 24px;',
+      '  right: 24px;',
       '  width: 56px;',
       '  height: 56px;',
       '  border-radius: 50%;',
@@ -53,7 +53,7 @@
       '#a11y-panel {',
       '  position: fixed;',
       '  bottom: 92px;',
-      '  left: 24px;',
+      '  right: 24px;',
       '  width: 300px;',
       '  max-height: 80vh;',
       '  overflow-y: auto;',
@@ -167,11 +167,11 @@
     fab.setAttribute('aria-expanded', 'false');
     fab.setAttribute('aria-controls', 'a11y-panel');
     fab.setAttribute('aria-haspopup', 'dialog');
-    fab.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="white" aria-hidden="true">' +
-      '<circle cx="12" cy="4" r="2"/>' +
-      '<path d="M19 7H5l1.5 5h11L19 7z"/>' +
-      '<path d="M9 12l-2 7M15 12l2 7"/>' +
-      '<path d="M9 19h6"/>' +
+     fab.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<circle cx="12" cy="5" r="2" fill="white"/>' +
+      '<path d="M12 7v7"/>' +
+      '<path d="M5 10c3 1.5 11 1.5 14 0"/>' +
+      '<path d="M8 20l4-6 4 6"/>' +
       '</svg>';
 
     /* Panel */
