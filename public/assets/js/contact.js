@@ -3,6 +3,8 @@
    גיל סיטון — מטפלת רגשית
    ============================================================= */
 
+// TODO: inject from build env
+const SOURCE_TOKEN = "gil_therapy_secure_2026";
 
 const WEBHOOK_URL = "https://hook.eu1.make.com/xac8wtpa12wjh2c3glfktolfowdvrbbw";
 const MAILTO_TO = 'therapy@gilsitton.com';
@@ -70,20 +72,20 @@ document.addEventListener('DOMContentLoaded', () => {
               });
             }
           } catch (e) {
-            console.warn('GA4 lead tracking failed:', e);
+            console.error('[contact]', e.message);
           }
           try {
             if (typeof fbq === 'function') {
               fbq('track', 'Lead');
             }
           } catch (e) {
-            console.warn('Meta Pixel lead tracking failed:', e);
+            console.error('[contact]', e.message);
           }
         } else {
           console.error("❌ Webhook fetch returned non-ok status");
         }
       } catch (err) {
-        console.error("❌ Fetch failed");
+        console.error('[contact]', err.message);
       }
     }
 
@@ -92,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
       try {
         window.location.href = buildMailto(payload);
       } catch (err) {
-        console.error('mailto failed:', err);
+        console.error('[contact]', err.message);
       }
     }
 
@@ -120,13 +122,14 @@ function collect(form) {
   return {
     site_source: "gil_therapy",
     name: form.querySelector('#contact-name')?.value.trim() || '',
-    phone: form.querySelector('#contact-phone')?.value.trim() || '',
+    // Strip dashes and spaces so Make.com receives a clean dialable number
+    phone: (form.querySelector('#contact-phone')?.value.trim() || '').replace(/[\-\s]/g, ''),
     email: form.querySelector('#contact-email')?.value.trim() || '',
     reason: SUBJECT_LABELS[subjectKey] || 'לא צוין',
     message: form.querySelector('#contact-message')?.value.trim() || '',
     date: dateStr,
     time: timeStr,
-    source_token: "gil_therapy_secure_2026"
+    source_token: SOURCE_TOKEN
   };
 }
 
@@ -139,8 +142,9 @@ function validate(form, p) {
   if (!p.phone) {
     showError('#contact-phone', 'נא למלא מספר טלפון');
     ok = false;
-  } else if (!/^[\d\-+\s]{7,15}$/.test(p.phone)) {
-    showError('#contact-phone', 'מספר הטלפון אינו תקין');
+  // Enforce Israeli prefix: +972 or 0, followed by digit 2-9 and 7-8 more digits
+  } else if (!/^(?:\+?972|0)[2-9]\d{7,8}$/.test(p.phone)) {
+    showError('#contact-phone', 'מספר הטלפון חייב להיות מספר ישראלי תקין');
     ok = false;
   }
   if (p.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email)) {

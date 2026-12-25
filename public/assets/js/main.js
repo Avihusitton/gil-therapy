@@ -20,6 +20,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const label = isDark ? 'עבור למצב בהיר' : 'עבור למצב כהה';
     document.querySelectorAll('.theme-toggle').forEach(function (btn) {
       btn.setAttribute('aria-label', label);
+      btn.setAttribute('title', label);
     });
   }
 
@@ -164,7 +165,7 @@ document.addEventListener('DOMContentLoaded', function () {
           });
         }
       } catch (err) {
-        console.warn('GA4 WhatsApp tracking failed:', err);
+        console.error('[contact]', err.message);
       }
       try {
         if (typeof fbq === 'function') {
@@ -174,7 +175,7 @@ document.addEventListener('DOMContentLoaded', function () {
           });
         }
       } catch (err) {
-        console.warn('Meta Pixel WhatsApp tracking failed:', err);
+        console.error('[contact]', err.message);
       }
     }
 
@@ -188,7 +189,7 @@ document.addEventListener('DOMContentLoaded', function () {
           });
         }
       } catch (err) {
-        console.warn('GA4 Phone tracking failed:', err);
+        console.error('[contact]', err.message);
       }
       try {
         if (typeof fbq === 'function') {
@@ -198,7 +199,7 @@ document.addEventListener('DOMContentLoaded', function () {
           });
         }
       } catch (err) {
-        console.warn('Meta Pixel Phone tracking failed:', err);
+        console.error('[contact]', err.message);
       }
     }
   });

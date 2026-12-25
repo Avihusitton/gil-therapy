@@ -9,7 +9,6 @@
 (function injectSchema() {
   var BASE_URL = 'https://gilsitton.com';
   var GEO = { lat: 30.9700, lon: 35.1700 }; // כפר רתמים (Mishav Rotem, Tamar Regional Council, IL)
-  var DATE_MODIFIED = '2026-05-11';
 
   /* ============================================================
      Person — E-E-A-T anchor (qualifications + experience)
